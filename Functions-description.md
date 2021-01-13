@@ -1,5 +1,3 @@
-LASCA pipeline library include different functions and utilities.  
-
 | Function  | Description|
 | ------------- | ------------- |
 | weibul_func(x,arg1,arg2,arg3)  | Fitting Weibull distribution in data.  |
